@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talab-aqar.github.io/sitemap.xml
